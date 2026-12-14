@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零斜率也在范围内，非法应手直接导致策略失败。",
+      "clause": "source-claim",
+      "conclusion": "固定系数的规则无法在对方所有合法分支上保持获胜。",
+      "definitions": "用前一对手步长乘固定斜率再加截距给出回应。",
+      "dependencies": "模加法、已访问集合和已用步长决定回应是否合法。",
+      "hypotheses": "十阶和十二阶允许白方任选合法开局，其余由黑方响应。",
+      "nonvacuity": "八个阶数共七百六十四组参数，各阶均允许零系数。",
+      "quantifiers": "从六到十三每个阶数，所有斜率和截距均取剩余类。",
+      "scope_and_credit": "限于第七页的有限仿射族，全称命题与实测一致，原文枚举数需另行更正。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4980cf41634190408ec059bbb69ca3137859c5e5fe42aae1c0a46cc8c44c8ebd",
+  "repository": "lean4human/L4H-20261214-125423-F29F-GordonGameCyclicAffineReplyObstruction",
+  "reviewer_operation": "site-review-_m7e2SoMBNG309jfsqHt7xDX5Z1QIYtiIziipukj8V4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "从六到十三每个阶数，所有斜率和截距均取剩余类。用前一对手步长乘固定斜率再加截距给出回应。十阶和十二阶允许白方任选合法开局，其余由黑方响应。固定系数的规则无法在对方所有合法分支上保持获胜。零斜率也在范围内，非法应手直接导致策略失败。八个阶数的系数对总数是七百六十四。模加法、已访问集合和已用步长决定回应是否合法。第七页第一项只排除仿射应手，不排除依赖历史的策略。",
+  "source_digest": "9370c01a894fec1beda51354d9671f50f7015b47bc5343a844e76cc58fde6c53",
+  "target_id": "proposition"
+}
