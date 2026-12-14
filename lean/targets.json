@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F29F-GordonGameCyclicAffineReplyObstruction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "397ce0ec80123d3268cf8dfaff80435d6201fc4d4752296a43a53af129837b28",
+      "source": {
+        "revision": "e304f062cb178a4eacb96625c1e84e00ec847837",
+        "path": "README.md",
+        "sha256": "9370c01a894fec1beda51354d9671f50f7015b47bc5343a844e76cc58fde6c53",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, affine replies",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every $6\\le n\\le13$, no fixed affine reply $d\\mapsto a d+b$ wins for the winning side in the cyclic game. When White wins, White may choose any legal first step before using the reply rule.",
+          "title": "Failure of fixed affine replies in small cyclic Gordon games",
+          "value": "The finite result gives concrete boundaries on strategies using only the previous opposing step."
+        },
+        "zh": {
+          "statement": "对每个 $6\\le n\\le13$，任何固定的仿射应手 $d\\mapsto a d+b$ 都无法为必胜方保持必胜。若白方是必胜方，则可先任选合法首步，再使用该应手。",
+          "title": "小阶循环 Gordon 游戏中固定仿射应手的失败",
+          "value": "这个有限结论界定了只依赖对手上一步的策略所能覆盖的范围。"
+        }
+      }
+    }
+  }
 }
